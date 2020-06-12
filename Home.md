@@ -1,5 +1,7 @@
 Welcome to the Engr101-Project-3 wiki!
 
+[Update #5 12.06 Completion Completed](https://github.com/LeifHolm/Engr101-Project-3/wiki/Update-%235-12.06-Completion-Completed)
+
 [Update #4 11.06 Core Completed](https://github.com/LeifHolm/Engr101-Project-3/wiki/Update-%234-11.06-Core-Completed)
 
 [Update #3 10.06 Initial Testing](https://github.com/LeifHolm/Engr101-Project-3/wiki/Update-%233-10.06-Initial-Testing)
