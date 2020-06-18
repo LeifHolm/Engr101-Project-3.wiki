@@ -1,5 +1,7 @@
 Welcome to the Engr101-Project-3 wiki!
 
+[Update #6 15.06 Installation Instructions and Challenge Progress](https://github.com/LeifHolm/Engr101-Project-3/wiki/Update-%236-15.06-Installation-Instructions-and-Challenge-Progress)
+
 [Update #5 12.06 Completion Completed](https://github.com/LeifHolm/Engr101-Project-3/wiki/Update-%235-12.06-Completion-Completed)
 
 [Update #4 11.06 Core Completed](https://github.com/LeifHolm/Engr101-Project-3/wiki/Update-%234-11.06-Core-Completed)
